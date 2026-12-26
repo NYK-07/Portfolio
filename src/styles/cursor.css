@@ -1,0 +1,30 @@
+.cursor-dot,
+.cursor-frame {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    pointer-events: none;
+    opacity: 0;
+    color: #fff;
+    mix-blend-mode: difference; /* روی همه‌ی رنگ‌ها دیده می‌شه */
+}
+.cursor-dot { width: 7px; height: 7px; margin: -3.5px; background: #fff; }
+.cursor-frame {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font: 1.3rem 'JetBrains Mono', monospace;
+}
+.cursor-frame.decode { animation: jitter .25s steps(2) infinite; }
+.cursor-frame.decode::after {
+    content: 'decode()';
+    position: absolute;
+    top: 100%;
+    right: 0;
+    font-size: .85rem;
+}
+@keyframes jitter { 50% { transform: translateX(5px) skewX(12deg); } }
+
+.has-cursor,
+.has-cursor * { cursor: none !important; }

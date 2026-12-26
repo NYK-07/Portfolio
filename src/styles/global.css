@@ -1,0 +1,30 @@
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:400 1.1rem/1.6 'Bricolage Grotesque',system-ui,sans-serif;background:#121118}
+a{color:inherit;text-underline-offset:.3em}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul{list-style-position:inside}
+:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.app{min-height:100svh;background:var(--bg);color:var(--fg);--bg:#121118;--fg:#f6f1e7;--from:50% 50%}
+.about{--bg:#f4e3b2;--fg:#28201a;--from:12% 100%}
+.projects{--bg:#2b3a9f;--fg:#f6f1e7;--from:37% 100%}
+.skills{--bg:#bde3ca;--fg:#14322a;--from:63% 100%}
+.contact{--bg:#ff7a59;--fg:#2a120c;--from:88% 100%}
+/* Each section opens as a circle from its own corner */
+.page{min-height:100svh;background:var(--bg);animation:open .7s cubic-bezier(.7,0,.2,1)}
+@keyframes open{from{clip-path:circle(0 at var(--from))}to{clip-path:circle(150% at var(--from))}}
+nav{position:fixed;inset:0 0 auto;z-index:2;display:flex;justify-content:center;flex-wrap:wrap;gap:.4rem;padding:.8rem;background:var(--bg)}
+nav a{padding:.4rem 1rem;border-radius:99px;font-weight:600;text-transform:capitalize;text-decoration:none;transition:scale .2s,background-color .2s}
+nav a:hover{scale:1.12}
+nav a.active{background:var(--fg);color:var(--bg)}
+nav .logo{font-weight:800}nav .logo.active{background:none;color:inherit}
+.home nav{inset:auto 0 0;flex-wrap:nowrap;align-items:flex-end;gap:.6rem;padding:0 1rem;background:none;height:11rem}
+.home nav a{flex:1;max-width:16rem;height:6.5rem;padding:1rem;border-radius:22px 22px 0 0;background:var(--c);color:var(--k);font-size:clamp(.85rem,3.6vw,1.6rem);font-weight:800;scale:1;transition:height .35s cubic-bezier(.3,1.6,.5,1),flex-grow .35s;animation:rise .6s var(--d) both}
+.home nav a:hover,.home nav a:focus-visible{height:10rem;flex-grow:1.5}
+.home nav small{display:block;margin-top:.8rem;font:400 .8rem 'JetBrains Mono',monospace;text-transform:none;opacity:0;transition:opacity .3s}
+.home nav a:hover small,.home nav a:focus-visible small{opacity:1}
+nav small{display:none}
+.to-about{--c:#f4e3b2;--k:#28201a;--d:.1s}.to-projects{--c:#2b3a9f;--k:#f6f1e7;--d:.2s}.to-skills{--c:#bde3ca;--k:#14322a;--d:.3s}.to-contact{--c:#ff7a59;--k:#2a120c;--d:.4s}
+@keyframes rise{from{translate:0 100%}}
+@media (max-width:600px){.home nav{gap:.3rem;padding:0 .4rem}.home nav a{padding:1rem .25rem;text-align:center}.home nav small{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
