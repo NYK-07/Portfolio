@@ -64,3 +64,28 @@
 .screen li{padding:.2rem .6rem;font-size:.85rem;border-radius:6px;background:var(--bg);color:var(--fg);font-weight:600;animation:pop .35s calc(var(--i) * 50ms) backwards}
 @keyframes pop{from{opacity:0;scale:.6}}
 .detail .block p{white-space:pre-line}
+
+.home nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.home nav small{max-height:0;margin:0;overflow:hidden;transition:max-height .3s,opacity .3s}
+.home nav a:hover small,.home nav a:focus-visible small{max-height:2rem;margin-top:.5rem}
+
+@media (max-width:600px){
+    /* منوی پایین */
+    .app:not(.home) nav{inset:auto .75rem calc(.75rem + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:auto repeat(4,minmax(0,1fr));align-items:stretch;gap:.2rem;padding:.35rem;background:var(--bg);color:var(--fg);border:2px solid var(--fg);border-radius:18px;box-shadow:0 5px 0 var(--fg)}
+    .app:not(.home) nav a{display:grid;place-items:center;min-height:2.75rem;padding:0;border-radius:12px;font:400 .7rem 'JetBrains Mono',monospace;scale:1}
+    .app:not(.home) nav a.logo{padding-inline:.7rem;border-right:2px solid var(--fg);border-radius:0;font:800 1rem 'Bricolage Grotesque',sans-serif}
+    .app:not(.home) nav a.active:not(.logo){background:var(--fg);color:var(--bg)}
+    .app:not(.home) .page{padding:2rem 1.25rem 7rem}
+
+    /* لیست پروژه‌ها */
+    .row{position:relative;padding:2.25rem 0}
+    .row:hover{background:none}
+    .row > div{width:100%}
+    .row h2{padding-right:5.5rem;margin-bottom:.6rem;line-height:1.3}
+    .row p{line-height:1.75}
+    .row .chips{margin-top:1.1rem;gap:.55rem}
+    .row a.open{position:absolute;top:2.45rem;right:0;padding:0 0 .15rem;border:0;border-bottom:2px solid;border-radius:0;font-size:0}
+    .row a.open::after{content:'Open ↗';font-size:.85rem;font-weight:600}
+    .row a.open:active{background:var(--fg);color:var(--bg)}
+    .row span.open{display:none}
+}
