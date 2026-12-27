@@ -51,7 +51,6 @@
 .log li:hover::before{background:var(--fg)}
 .log small{font:.8rem 'JetBrains Mono',monospace;opacity:.7}
 .log h3{font-size:1.15rem}
-/* صفحه‌ی جزئیات پروژه */
 .page .detail h1{color:#ffd166;font-size:clamp(2.8rem,9vw,6rem);margin-bottom:1rem}
 .detail .lead{font-size:1.25rem;line-height:1.6;max-width:36rem;opacity:.85;padding-left:1rem;border-left:4px solid #ff7a59}
 .detail .block{display:grid;grid-template-columns:12rem 1fr;gap:1rem 2rem;border-top:1px solid #ffffff33;margin-top:2.5rem}
@@ -76,7 +75,6 @@
     .app:not(.home) nav a.logo{padding-inline:.7rem;border-right:2px solid var(--fg);border-radius:0;font:800 1rem 'Bricolage Grotesque',sans-serif}
     .app:not(.home) nav a.active:not(.logo){background:var(--fg);color:var(--bg)}
     .app:not(.home) .page{padding:2rem 1.25rem 7rem}
-
     /* لیست پروژه‌ها */
     .row{position:relative;padding:2.25rem 0}
     .row:hover{background:none}
@@ -89,3 +87,7 @@
     .row a.open:active{background:var(--fg);color:var(--bg)}
     .row span.open{display:none}
 }
+/*!* شماره‌ی خودکار پروژه‌ها *!*/
+.projects .page{counter-reset:project}
+.projects .row{counter-increment:project;padding-inline:1rem;border-radius:12px}
+.projects .row h2::before{content:counter(project,decimal-leading-zero);margin-right:.7rem;font:400 .85rem 'JetBrains Mono',monospace;color:#ffd166}
