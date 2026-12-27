@@ -44,7 +44,7 @@ export const projects = [
     slug: 'UNO-Project',
     title: 'UNO Game',
     summary: 'UNO card game featuring interactive gameplay and custom data structures.',
-    tags: ['Java', 'JavaFX'],
+    tags: ['Java', 'JavaFX', 'MVC'],
     year: '2026',
     overview: 'A Java-based UNO card game developed with JavaFX, following the Model-View-Controller (MVC) architecture to separate game logic, user interface, and application control.' +
         ' The game features interactive gameplay with human and AI players, turn management, card matching, special actions, and scoring.' +
@@ -56,14 +56,51 @@ export const projects = [
         'The project also aims to strengthen object-oriented programming skills, improve problem-solving abilities,' +
         ' and demonstrate how complex game mechanics can be organized into reusable and maintainable components.',
     features: ['Interactive Gameplay', 'AI Opponents', 'Multiple Game Modes', 'Custom Data Structures', 'Game Management', 'Scoring & Leaderboard'],
-    githubUrl: '',
+    githubUrl: 'https://github.com/nikan85/UNO-Simulator',
+    demoUrl: '',
+  },
+  {
+    slug: 'FarmFrenzy2',
+    title: 'Farm Frenzy 2',
+    summary: 'A 2D farm-management strategy game in Java and JavaFX',
+    tags: ['Java', 'JavaFX','MySQL', 'MVC'],
+    year: '2026',
+    overview: 'Farm Frenzy 2 is a simplified implementation of the popular time-management game of the same name, built as a desktop application.' +
+        ' The player runs a small farm on a 5×6 grid. You plant grass for your chickens to eat, collect the eggs they lay,' +
+        ' store them in a warehouse with limited capacity, and process them into egg powder using a machine. Goods are sold for coins,' +
+        ' which you spend on new chickens and farm upgrades. The game has six levels, each with its own goals,' +
+        ' and every level is rated Gold or Silver depending on how fast you finish it.',
+    purpose: 'This project was the final project for my Advanced Programming course.' +
+        ' I built it to apply object-oriented design and clean architecture in a real application. ' +
+        'The main goals were to use OOP principles (encapsulation, inheritance, polymorphism, abstraction)' +
+        ' and the MVC pattern across a game with many connected features.' +
+        ' I also wanted to handle concurrency safely in JavaFX and to save player progress in a database.',
+    features: ['Living animal system', 'Production chain', 'Resource management', 'Level progression', 'Persistent progress'],
+    githubUrl: 'https://github.com/nikan85/FarmFrenzy2',
+    demoUrl: '',
+  },
+  {
+    slug: 'TwitterSimulator',
+    title: 'Twitter Simulator',
+    summary: 'A social media platform inspired by X (Twitter), built with Java, JavaFX and MySQL.',
+    tags: ['Java', 'JavaFX','MySQL', 'Socket Programming', 'MVC'],
+    year: '2026',
+    overview: 'X Clone is a social media platform that recreates the core experience of X (Twitter). ' +
+        'Users can create accounts, share text and media posts, reply, like, follow others, search by username, post text or hashtag, and chat privately in real time.' +
+        ' It also includes premium subscription tiers and an admin panel for moderating users and posts.' +
+        ' The project was developed in two phases for the Advanced Programming course at the University of Isfahan.',
+    purpose: 'The goal of this project was to apply object-oriented programming and software design principles to a complete, multi-feature application.' +
+        ' The first phase established the domain model, business logic, MVC architecture and graphical interface. ' +
+        'The second phase turned it into a persistent, client-server system using a relational database and concurrent programming.',
+    features: ['Posts and interactions', 'Discovery', 'Profiles and social network', 'Premium accounts', 'Administration'],
+    githubUrl: 'https://github.com/nikan85/Twitter-Simulator',
     demoUrl: '',
   },
   {
     slug: 'Twitter-Doc',
     title: 'Twitter Doc',
     summary: 'Project documentation site for advanced programming project',
-    tags: ['HTML', 'CSS', 'Javascript'],
+    tags: ['HTML', 'CSS', 'JavaScript'],
     year: '2026',
     overview: 'This project is a bilingual-feeling, Persian (RTL) documentation site for "X Simulator," a university Advanced Programming project' +
         ' that recreates the core of the X (Twitter) platform using Java, JavaFX, and MVC. ' +
@@ -81,7 +118,7 @@ export const projects = [
     slug: '2048-Doc',
     title: '2048 Doc',
     summary: 'Project documentation site for basic programing final project',
-    tags: ['HTML', 'CSS', 'Javascript'],
+    tags: ['HTML', 'CSS', 'JavaScript'],
     year: '2026',
     overview: 'This is a responsive documentation site for a university final project at the University of Isfahan:' +
         ' a console-based implementation of the 2048 puzzle game in C/C++.' +
